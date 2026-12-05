@@ -130,6 +130,42 @@
   .readme-page .github-markdown-content .paper-links a:hover {
     color: var(--accent);
   }
+
+  /* Item dividers: a short, left-anchored version of the theme's gradient
+     <hr>, drawn above every h2 after the first (Abstract). Done in CSS so
+     new index items get one with no extra markup. */
+  .readme-page .github-markdown-content h2:not(:first-of-type)::before {
+    content: "";
+    display: block;
+    width: min(14rem, 35%);
+    height: 2px;
+    margin-bottom: 1.4rem;
+    background: linear-gradient(90deg, var(--viz-primary), var(--viz-compare), transparent);
+  }
+
+  /* Group break between the paper itself and the supplements that follow.
+     The full-width rule replaces the short divider on the first h2 after it. */
+  .readme-page .github-markdown-content hr.paper-section-break {
+    margin: 3.6rem 0 1.2rem;
+  }
+
+  .readme-page .github-markdown-content .paper-section-label {
+    margin: 0;
+    color: var(--viz-compare);
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 0.68rem;
+    font-weight: 600;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+
+  .readme-page .github-markdown-content .paper-section-label + h2 {
+    margin-top: 1.2rem;
+  }
+
+  .readme-page .github-markdown-content .paper-section-label + h2::before {
+    display: none;
+  }
 </style>
 </head>
 <body class="readme-page">
@@ -217,8 +253,11 @@ preservation.</p>
             <a class="paper-btn primary" href="./updates/ERRATA.html">Read the Errata</a>
         </div>
 
-	<h2>2026 Literature Survey</H2>
-	<p class="paper-prose">Formalizing the Obvious: A Literature Survey on the Way to Writing Down Management.</p>
+        <hr class="paper-section-break">
+        <p class="paper-section-label">Supplements &amp; Updates</p>
+
+        <h2>2026 Literature Survey</h2>
+        <p class="paper-prose">Formalizing the Obvious: A Literature Survey on the Way to Writing Down Management.</p>
         <div class="paper-actions">
             <a class="paper-btn primary" href="./updates/202605_Literature_Survey.html">Read Review</a>
         </div>
@@ -234,7 +273,7 @@ preservation.</p>
         <p class="paper-prose">A GUM Supplementary note on converting an AI expense into an organizational
 accomplishment. Tracing a single number &mdash; token consumption &mdash; as it is
 promoted from measure to metric, indicator, KPI, target, and incentive, the
-note shows how a misconstrued metered input becomes a target output - itransformed into a victory banner. Once maximizing the
+note shows how a misconstrued metered input becomes a target output - transformed into a victory banner. Once maximizing the
 input is rewarded, Goodhart and Campbell do the rest: the organization becomes
 very good at consuming tokens, which should not be confused with becoming good
 at anything else.</p>

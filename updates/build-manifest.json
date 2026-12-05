@@ -8,6 +8,12 @@
       "description": "draft draft draft draft"
     },
     {
+      "source": "202605_Literature_Survey.md",
+      "output": "202605_Literature_Survey.html",
+      "label": "Lit. Survey",
+      "description": "Formalizing the Obvious: A ALiterature Survey onb the Way to Writing Down Management."
+    },
+    {
       "source": "Fear_and_Loathing_in_the_Value_Stream.md",
       "output": "Fear_and_Loathing_in_the_Value_Stream.html",
       "label": "SUPPLEMENTARY NOTE",

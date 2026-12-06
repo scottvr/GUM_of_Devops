@@ -1,16 +1,8 @@
 # Formalizing the Obvious: A Literature Survey on the Way to Writing Down Management
 
-I am honored to have my recent paper, [*The Grand Unified Model of DevOps/SRE Dynamics*](https://sigbovik.org/2026/proceedings.pdf#page=897),
-published in the proceedings of [SIGBOVIK 2026](https://sigbovik.org/2026/). While I am additionally *surprised* to have it
-published *anywhere*, the fact that it was within the proceedings of the conference is perhaps
-a useful signal as to the paper's tone and temperament, as well as the astute reading skills of those
-who served as peer-reviewers.
+In the time between SIGBOVIK 2026 and the publishing of the conference proceedings a couple of weeks ago, I have been working on a follow-up paper, toward a “GUM 2.0". While researching the literature published since the the writing of GUM 1.0, I have been surprised by how much the present literature has been inching toward adjacent territory: formal models of delivery throughput, causal models of developer experience, and quantitative models of technical debt are all converging on pieces of the same socio-technical system.
 
-What was more surprising to me, though, was how much recent literature appearing elsewhere is inching 
-toward adjacent territory: formal models of delivery throughput, causal models of developer experience, 
-and quantitative models of technical debt are all converging on pieces of the same socio-technical system. 
-
-This post surveys three of those papers through a lens focused on approaching good-faith.
+This post surveys three of those papers.
 
 ---
 
